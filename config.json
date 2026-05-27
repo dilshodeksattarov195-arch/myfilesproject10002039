@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "authselete",
+        "uuid": 10007412,
+        "checksum": "2edtzf"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "production"
+    }
+}
